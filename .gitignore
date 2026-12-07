@@ -1,0 +1,28 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.*
+
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+
+# Vector database
+chroma_db/
+
+# Runtime data
+uploads/
+*.sqlite3
+
+# IDE
+.vscode/
+
+# Testing
+.pytest_cache/
